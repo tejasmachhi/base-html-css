@@ -1,55 +1,84 @@
-/* Base Styles (Mobile First) */
-body {
-  font-family: 'Inter', sans-serif;
-  margin: 0;
-  padding: 0;
-  background-color: #f9f9f9;
+/* Tablet: 601px to 1024px */
+@media (max-width: 1024px) {
+  .hero {
+    padding: 72px 0;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .box-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
-h1, h2, h3, h4, h5, h6 {
-  font-family: 'Inter', sans-serif;
-  color: #222;
-  line-height: 1.3;
-  font-weight: 600;
-  margin-bottom: 10px;
+/* Mobile & Small Tablet: max-width 768px */
+@media (max-width: 768px) {
+  .navbar {
+    position: relative;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    width: 100%;
+    gap: 0;
+    padding: 8px 0 4px;
+    margin-top: 12px;
+    border-top: 1px solid #e5e7eb;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links a {
+    width: 100%;
+    padding: 10px 4px;
+    border-bottom: 1px solid #f3f4f6;
+  }
+
+  .nav-links a:last-child {
+    border-bottom: none;
+  }
 }
 
-a {
-  text-decoration: none;
-  color: #007bff;
-}
-
-p {
-  font-size: 16px;
-  color: #444;
-  line-height: 1.6;
-  margin-bottom: 16px;
-}
-
-/* Small Devices (Mobile): max-width 600px */
+/* Mobile: max-width 600px */
 @media (max-width: 600px) {
-  h1 { font-size: 22px; margin: 10px 0 12px 0; }
-  h2 { font-size: 18px; margin: 10px 0 12px 0; }
-  h3 { font-size: 16px; margin: 8px 0 10px 0; }
-  p { font-size: 14px; margin-bottom: 12px; }
-  a { font-size: 14px; line-height: 1.6; }
-}
+  .hero {
+    padding: 56px 0;
+  }
 
-/* Medium Devices (Tablet): 601px to 1024px */
-@media (min-width: 601px) and (max-width: 1024px) {
-  h1 { font-size: 28px; margin: 12px 0 16px 0; }
-  h2 { font-size: 24px; margin: 12px 0 16px 0; }
-  h3 { font-size: 22px; margin: 10px 0 14px 0; }
-  p { font-size: 15px; margin-bottom: 14px; }
-  a { font-size: 15px; line-height: 1.7; }
-}
+  .hero h1 {
+    font-size: 28px;
+  }
 
-/* Large Devices (Laptop/Desktop): 1025px and up */
-@media (min-width: 1025px) {
-  h1 { font-size: 32px; margin: 20px 0 24px 0; }
-  h2 { font-size: 28px; margin: 20px 0 24px 0; }
-  h3 { font-size: 24px; margin: 16px 0 20px 0; }
-  p { font-size: 16px; margin-bottom: 16px; }
-  a { font-size: 16px; line-height: 1.8; }
+  .hero p {
+    font-size: 15px;
+  }
+
+  .features {
+    padding: 48px 0;
+  }
+
+  .section-title {
+    font-size: 26px;
+  }
+
+  .box-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+  }
 }
-    
